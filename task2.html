@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Information</title>
+</head>
+<body>
+
+    <h1>Student Information</h1>
+
+    <div id="student"></div>
+
+    <script>
+        // Variables
+        let studentName = "Abdullah Dawood";
+        let rollNumber = "2601607";
+        let department = "Software Engineering";
+        let semester = "1st Semester";
+
+        // Display information
+        document.getElementById("student").innerHTML =
+            "<h2>Student Details</h2>" +
+            "<p>Name: " + studentName + "</p>" +
+            "<p>Roll Number: " + rollNumber + "</p>" +
+            "<p>Department: " + department + "</p>" +
+            "<p>Semester: " + semester + "</p>";
+    </script>
+
+</body>
+</html>
